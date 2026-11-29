@@ -3,68 +3,14 @@
   "source": "НИМХ — филиал Пловдив",
   "sourceUrl": "https://plovdiv.meteo.bg/krichim/index.php",
   "timezone": "Europe/Sofia",
-  "fetchedAt": "2026-11-29T08:41:31+00:00",
+  "fetchedAt": "2026-11-29T17:44:37+00:00",
   "latest": {
-    "observedAtLocal": "2026-11-29T10:00:00",
-    "observedAt": "2026-11-29T10:00:00+02:00",
-    "levelCm": 22,
-    "flowM3s": 1.05
+    "observedAtLocal": "2026-11-29T19:00:00",
+    "observedAt": "2026-11-29T19:00:00+02:00",
+    "levelCm": 21,
+    "flowM3s": 1.007
   },
   "history": [
-    {
-      "observedAtLocal": "2026-11-25T11:00:00",
-      "observedAt": "2026-11-25T11:00:00+02:00",
-      "levelCm": 14,
-      "flowM3s": 1.544
-    },
-    {
-      "observedAtLocal": "2026-11-25T12:00:00",
-      "observedAt": "2026-11-25T12:00:00+02:00",
-      "levelCm": 14,
-      "flowM3s": 1.544
-    },
-    {
-      "observedAtLocal": "2026-11-25T13:00:00",
-      "observedAt": "2026-11-25T13:00:00+02:00",
-      "levelCm": 13,
-      "flowM3s": 1.489
-    },
-    {
-      "observedAtLocal": "2026-11-25T14:00:00",
-      "observedAt": "2026-11-25T14:00:00+02:00",
-      "levelCm": 13,
-      "flowM3s": 1.489
-    },
-    {
-      "observedAtLocal": "2026-11-25T15:00:00",
-      "observedAt": "2026-11-25T15:00:00+02:00",
-      "levelCm": 13,
-      "flowM3s": 1.489
-    },
-    {
-      "observedAtLocal": "2026-11-25T16:00:00",
-      "observedAt": "2026-11-25T16:00:00+02:00",
-      "levelCm": 14,
-      "flowM3s": 1.544
-    },
-    {
-      "observedAtLocal": "2026-11-25T17:00:00",
-      "observedAt": "2026-11-25T17:00:00+02:00",
-      "levelCm": 14,
-      "flowM3s": 1.544
-    },
-    {
-      "observedAtLocal": "2026-11-25T18:00:00",
-      "observedAt": "2026-11-25T18:00:00+02:00",
-      "levelCm": 16,
-      "flowM3s": 1.655
-    },
-    {
-      "observedAtLocal": "2026-11-25T19:00:00",
-      "observedAt": "2026-11-25T19:00:00+02:00",
-      "levelCm": 78,
-      "flowM3s": 8.09
-    },
     {
       "observedAtLocal": "2026-11-25T20:00:00",
       "observedAt": "2026-11-25T20:00:00+02:00",
@@ -586,6 +532,60 @@
       "observedAt": "2026-11-29T10:00:00+02:00",
       "levelCm": 22,
       "flowM3s": 1.05
+    },
+    {
+      "observedAtLocal": "2026-11-29T11:00:00",
+      "observedAt": "2026-11-29T11:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
+    },
+    {
+      "observedAtLocal": "2026-11-29T12:00:00",
+      "observedAt": "2026-11-29T12:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
+    },
+    {
+      "observedAtLocal": "2026-11-29T13:00:00",
+      "observedAt": "2026-11-29T13:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
+    },
+    {
+      "observedAtLocal": "2026-11-29T14:00:00",
+      "observedAt": "2026-11-29T14:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-29T15:00:00",
+      "observedAt": "2026-11-29T15:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-29T16:00:00",
+      "observedAt": "2026-11-29T16:00:00+02:00",
+      "levelCm": 19,
+      "flowM3s": 0.928
+    },
+    {
+      "observedAtLocal": "2026-11-29T17:00:00",
+      "observedAt": "2026-11-29T17:00:00+02:00",
+      "levelCm": 22,
+      "flowM3s": 1.05
+    },
+    {
+      "observedAtLocal": "2026-11-29T18:00:00",
+      "observedAt": "2026-11-29T18:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
+    },
+    {
+      "observedAtLocal": "2026-11-29T19:00:00",
+      "observedAt": "2026-11-29T19:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
     }
   ],
   "disclaimer": "Оперативни измервания. Не гарантират безопасност при работа на ВЕЦ."
