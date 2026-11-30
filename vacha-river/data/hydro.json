@@ -3,98 +3,14 @@
   "source": "НИМХ — филиал Пловдив",
   "sourceUrl": "https://plovdiv.meteo.bg/krichim/index.php",
   "timezone": "Europe/Sofia",
-  "fetchedAt": "2026-11-30T08:05:37+00:00",
+  "fetchedAt": "2026-11-30T21:20:10+00:00",
   "latest": {
-    "observedAtLocal": "2026-11-30T09:00:00",
-    "observedAt": "2026-11-30T09:00:00+02:00",
-    "levelCm": 16,
-    "flowM3s": 0.82
+    "observedAtLocal": "2026-11-30T23:00:00",
+    "observedAt": "2026-11-30T23:00:00+02:00",
+    "levelCm": 21,
+    "flowM3s": 1.007
   },
   "history": [
-    {
-      "observedAtLocal": "2026-11-26T10:00:00",
-      "observedAt": "2026-11-26T10:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-11-26T11:00:00",
-      "observedAt": "2026-11-26T11:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T12:00:00",
-      "observedAt": "2026-11-26T12:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T13:00:00",
-      "observedAt": "2026-11-26T13:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T14:00:00",
-      "observedAt": "2026-11-26T14:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T15:00:00",
-      "observedAt": "2026-11-26T15:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T16:00:00",
-      "observedAt": "2026-11-26T16:00:00+02:00",
-      "levelCm": 21,
-      "flowM3s": 1.007
-    },
-    {
-      "observedAtLocal": "2026-11-26T17:00:00",
-      "observedAt": "2026-11-26T17:00:00+02:00",
-      "levelCm": 22,
-      "flowM3s": 1.05
-    },
-    {
-      "observedAtLocal": "2026-11-26T18:00:00",
-      "observedAt": "2026-11-26T18:00:00+02:00",
-      "levelCm": 22,
-      "flowM3s": 1.05
-    },
-    {
-      "observedAtLocal": "2026-11-26T19:00:00",
-      "observedAt": "2026-11-26T19:00:00+02:00",
-      "levelCm": 22,
-      "flowM3s": 1.05
-    },
-    {
-      "observedAtLocal": "2026-11-26T20:00:00",
-      "observedAt": "2026-11-26T20:00:00+02:00",
-      "levelCm": 22,
-      "flowM3s": 1.05
-    },
-    {
-      "observedAtLocal": "2026-11-26T21:00:00",
-      "observedAt": "2026-11-26T21:00:00+02:00",
-      "levelCm": 27,
-      "flowM3s": 1.331
-    },
-    {
-      "observedAtLocal": "2026-11-26T22:00:00",
-      "observedAt": "2026-11-26T22:00:00+02:00",
-      "levelCm": 27,
-      "flowM3s": 1.331
-    },
-    {
-      "observedAtLocal": "2026-11-26T23:00:00",
-      "observedAt": "2026-11-26T23:00:00+02:00",
-      "levelCm": 22,
-      "flowM3s": 1.05
-    },
     {
       "observedAtLocal": "2026-11-27T00:00:00",
       "observedAt": "2026-11-27T00:00:00+02:00",
@@ -586,6 +502,90 @@
       "observedAt": "2026-11-30T09:00:00+02:00",
       "levelCm": 16,
       "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T10:00:00",
+      "observedAt": "2026-11-30T10:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T11:00:00",
+      "observedAt": "2026-11-30T11:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T12:00:00",
+      "observedAt": "2026-11-30T12:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T13:00:00",
+      "observedAt": "2026-11-30T13:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T14:00:00",
+      "observedAt": "2026-11-30T14:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T15:00:00",
+      "observedAt": "2026-11-30T15:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T16:00:00",
+      "observedAt": "2026-11-30T16:00:00+02:00",
+      "levelCm": 16,
+      "flowM3s": 0.82
+    },
+    {
+      "observedAtLocal": "2026-11-30T17:00:00",
+      "observedAt": "2026-11-30T17:00:00+02:00",
+      "levelCm": 19,
+      "flowM3s": 0.928
+    },
+    {
+      "observedAtLocal": "2026-11-30T18:00:00",
+      "observedAt": "2026-11-30T18:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-30T19:00:00",
+      "observedAt": "2026-11-30T19:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-30T20:00:00",
+      "observedAt": "2026-11-30T20:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-30T21:00:00",
+      "observedAt": "2026-11-30T21:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-30T22:00:00",
+      "observedAt": "2026-11-30T22:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-11-30T23:00:00",
+      "observedAt": "2026-11-30T23:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
     }
   ],
   "disclaimer": "Оперативни измервания. Не гарантират безопасност при работа на ВЕЦ."
