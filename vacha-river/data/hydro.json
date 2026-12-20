@@ -3,44 +3,14 @@
   "source": "НИМХ — филиал Пловдив",
   "sourceUrl": "https://plovdiv.meteo.bg/krichim/index.php",
   "timezone": "Europe/Sofia",
-  "fetchedAt": "2026-12-20T13:14:07+00:00",
+  "fetchedAt": "2026-12-20T18:18:44+00:00",
   "latest": {
-    "observedAtLocal": "2026-12-20T15:00:00",
-    "observedAt": "2026-12-20T15:00:00+02:00",
+    "observedAtLocal": "2026-12-20T20:00:00",
+    "observedAt": "2026-12-20T20:00:00+02:00",
     "levelCm": 20,
     "flowM3s": 0.967
   },
   "history": [
-    {
-      "observedAtLocal": "2026-12-16T15:00:00",
-      "observedAt": "2026-12-16T15:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T16:00:00",
-      "observedAt": "2026-12-16T16:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T17:00:00",
-      "observedAt": "2026-12-16T17:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T18:00:00",
-      "observedAt": "2026-12-16T18:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T19:00:00",
-      "observedAt": "2026-12-16T19:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
     {
       "observedAtLocal": "2026-12-16T20:00:00",
       "observedAt": "2026-12-16T20:00:00+02:00",
@@ -584,6 +554,36 @@
     {
       "observedAtLocal": "2026-12-20T15:00:00",
       "observedAt": "2026-12-20T15:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T16:00:00",
+      "observedAt": "2026-12-20T16:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T17:00:00",
+      "observedAt": "2026-12-20T17:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T18:00:00",
+      "observedAt": "2026-12-20T18:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T19:00:00",
+      "observedAt": "2026-12-20T19:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T20:00:00",
+      "observedAt": "2026-12-20T20:00:00+02:00",
       "levelCm": 20,
       "flowM3s": 0.967
     }
