@@ -3,38 +3,14 @@
   "source": "НИМХ — филиал Пловдив",
   "sourceUrl": "https://plovdiv.meteo.bg/krichim/index.php",
   "timezone": "Europe/Sofia",
-  "fetchedAt": "2026-12-20T18:18:44+00:00",
+  "fetchedAt": "2026-12-20T22:18:59+00:00",
   "latest": {
-    "observedAtLocal": "2026-12-20T20:00:00",
-    "observedAt": "2026-12-20T20:00:00+02:00",
-    "levelCm": 20,
-    "flowM3s": 0.967
+    "observedAtLocal": "2026-12-21T00:00:00",
+    "observedAt": "2026-12-21T00:00:00+02:00",
+    "levelCm": 21,
+    "flowM3s": 1.007
   },
   "history": [
-    {
-      "observedAtLocal": "2026-12-16T20:00:00",
-      "observedAt": "2026-12-16T20:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T21:00:00",
-      "observedAt": "2026-12-16T21:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T22:00:00",
-      "observedAt": "2026-12-16T22:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
-    {
-      "observedAtLocal": "2026-12-16T23:00:00",
-      "observedAt": "2026-12-16T23:00:00+02:00",
-      "levelCm": 20,
-      "flowM3s": 0.967
-    },
     {
       "observedAtLocal": "2026-12-17T00:00:00",
       "observedAt": "2026-12-17T00:00:00+02:00",
@@ -586,6 +562,30 @@
       "observedAt": "2026-12-20T20:00:00+02:00",
       "levelCm": 20,
       "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-20T21:00:00",
+      "observedAt": "2026-12-20T21:00:00+02:00",
+      "levelCm": 23,
+      "flowM3s": 1.096
+    },
+    {
+      "observedAtLocal": "2026-12-20T22:00:00",
+      "observedAt": "2026-12-20T22:00:00+02:00",
+      "levelCm": 23,
+      "flowM3s": 1.096
+    },
+    {
+      "observedAtLocal": "2026-12-20T23:00:00",
+      "observedAt": "2026-12-20T23:00:00+02:00",
+      "levelCm": 20,
+      "flowM3s": 0.967
+    },
+    {
+      "observedAtLocal": "2026-12-21T00:00:00",
+      "observedAt": "2026-12-21T00:00:00+02:00",
+      "levelCm": 21,
+      "flowM3s": 1.007
     }
   ],
   "disclaimer": "Оперативни измервания. Не гарантират безопасност при работа на ВЕЦ."
